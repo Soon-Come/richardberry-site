@@ -1,0 +1,6 @@
+screenshots/
+draft-orig/
+.DS_Store
+node_modules/
+.vercel/
+*.log
